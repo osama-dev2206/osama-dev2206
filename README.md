@@ -1,8 +1,8 @@
-<!-- Gif header 
+<!-- Gif header -->
  <p align="center">
   <img height="200" src="https://github-readme-utils.vercel.app/api/gif/anime" alt="Random Anime GiF">
 </p>  
--->  
+
 
 <!-- Animated Name -->
 <h1 align="center">
@@ -38,24 +38,32 @@
 <!-- Languages and Tools -->
 ## 🛠️ Languages & Tools
 
+### Programming Languages
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,cs,dotnet,windows,visualstudio,vscode,git,github,notion" />
-  </a>
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg"
-       height="48"
-       alt="Microsoft SQL Server" />
-
-  <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705"
-       height="48"
-       alt="draw.io" />
-
-  <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white"
-       alt="ADO.NET" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,dart" />
 </p>
 
----
+### Frameworks & Technologies
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=dotnet" style="margin-right: 15px;" />
+  <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+</p>
+
+### Database
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="48" />
+</p>
+
+### Development Tools & IDEs
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=windows,visualstudio,vscode,git,github" />
+</p>
+
+### Design & Documentation
+<p align="left">
+  <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" height="48" style="margin-right: 15px;" />
+  <img src="https://skillicons.dev/icons?i=notion,obsidian" />
+</p>
 
 <!-- Stats -->
  ## 📊 GitHub Stats
