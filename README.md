@@ -21,7 +21,9 @@
 <!-- About Me -->
 ## 👨‍💻 About Me 
 
-- 🎓 I’m a student at ERU (Egyptian Russian University) 
+- 🎓 I’m a student at ERU (Egyptian Russian University)
+
+- 😑 I'm .Net Developer (in learning path) and Flutter Learner (just starting it)
 
 - 🔭 Currently working through a roadmap to build a solid foundation in programming and flutter in parallel.
 
