@@ -45,8 +45,12 @@
 
 ### Frameworks & Technologies
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet" style="margin-right: 15px;" />
+ <p align="left">
+  <img src="https://skillicons.dev/icons?i=dotnet"
+       style="margin-right: 50px;" />
+
   <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+</p>
 </p>
 
 ### Database
