@@ -25,9 +25,9 @@
 
 - 😑 I'm .Net Developer (in learning path) and Flutter Learner (just starting it)
 
-- 🔭 Currently working through a roadmap to build a solid foundation in programming and flutter in parallel.
+- 🔭 Currently working through a roadmap to build a solid foundation in programming and learning flutter in parallel.
 
-- 😒 I'm currently Studying Dart To Get Ready For Flutter Framework And Finishing Small Stuff In DVLD.
+- 😒 I'm currently Studying Dart To Get Ready For Flutter Framework And Studying Advanced Concepts In C#
 
 ---
 <div align="center">
