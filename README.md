@@ -62,7 +62,13 @@
 
 ### Development Tools & IDEs
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=windows,visualstudio,vscode,git,github" />
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github" />
+</p>
+
+### Development Environment
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=windows" />
+  <img src="https://cdn.simpleicons.org/android/3DDC84" height="48" />
 </p>
 
 ### Design & Documentation
