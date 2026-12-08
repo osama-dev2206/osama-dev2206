@@ -15,7 +15,7 @@
 <!-- Animated Name -->
 <h1 align="center">
   <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=45&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Hey+bro,+I'm+Osama!" 
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=45&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Hey+bro,+I'm+OSAMA !" 
     alt="Typing SVG"
     height="60"
 />
