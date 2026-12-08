@@ -30,9 +30,13 @@
 - 😒 I'm currently Studying Flutter Framework And Studying Advanced Concepts In C#
 
 ---
+<!-- Roadmaps --> 
 <div align="center">
   <a href="https://drive.google.com/file/d/1_bNUtecA7cLqLwKkWNL36nUF1D7txrAy/view?usp=sharing" target="_blank">
-    <img src="https://img.shields.io/badge/My%20Roadmap-blue?style=for-the-badge&logo=openstreetmap&logoColor=white" />
+    <img src="https://img.shields.io/badge/Foundation%20%26%20.NET%20Roadmap-blue?style=for-the-badge" />
+  </a>
+  <a href="https://drive.google.com/file/d/1kM1IU8kIIE2bs_dy53lajVDdv15nWhcS/view?usp=sharing" target="_blank">
+    <img src="https://img.shields.io/badge/Flutter%20Roadmap-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   </a>
 </div>
 
@@ -47,13 +51,9 @@
 
 ### Frameworks & Technologies
 <p align="left">
- <p align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet"
-       style="margin-right: 50px;" />
+  <img src="https://skillicons.dev/icons?i=dotnet,flutter" />
+</p>
 
-  <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-</p>
-</p>
 
 ### Database
 <p align="left">
