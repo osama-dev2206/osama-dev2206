@@ -65,7 +65,7 @@
   <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github" />
 </p>
 
-### Development Environment
+### Development Environments
 <p align="left">
   <img src="https://skillicons.dev/icons?i=windows" />
   <img src="https://cdn.simpleicons.org/android/3DDC84" height="48" />
@@ -86,4 +86,4 @@
 <!-- Contact -->
 ## 📬 Connect with Me &nbsp;
 [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osama-mohamoud-485677322)
-<!--[![Telegram Badge](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/what_do_you_need_bro) -->
+
