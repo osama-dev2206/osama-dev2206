@@ -67,8 +67,8 @@
 
 ### Design & Documentation
 <p align="left">
-  <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" height="48" style="margin-right: 15px;" />
-  <img src="https://skillicons.dev/icons?i=notion,obsidian" />
+  <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" height="48" />
+  <img src="https://skillicons.dev/icons?i=figma,notion,obsidian" />
 </p>
 
 <!-- Stats -->
@@ -79,6 +79,5 @@
 
 <!-- Contact -->
 ## 📬 Connect with Me &nbsp;
-<!-- [![Instagram Badge](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/osama.mohamoud2006) --> 
 [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osama-mohamoud-485677322)
 <!--[![Telegram Badge](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/what_do_you_need_bro) -->
