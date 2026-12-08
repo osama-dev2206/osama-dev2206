@@ -1,8 +1,16 @@
 <!-- Gif header -->
- <p align="center">
-  <img height="200" src="https://github-readme-utils.vercel.app/api/gif/anime" alt="Random Anime GiF">
+ <!--  <p align="center">
+<img height="200" src="https://github-readme-utils.vercel.app/api/gif/anime" alt="Random Anime GiF"> 
+  
 </p>  
+-->
 
+<!-- Header GIF -->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/81246bf0-4911-430b-b71e-55a5d0c8b739"
+       alt="River Under Rail Bridge"
+       width="100%" />
+</p>
 
 <!-- Animated Name -->
 <h1 align="center">
