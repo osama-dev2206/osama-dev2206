@@ -93,5 +93,5 @@
 
 <!-- Contact -->
 ## 📬 Connect with Me &nbsp;
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osama-mohamoud-485677322)
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ma-mohamoud-485677322)
 
